@@ -1,7 +1,7 @@
 // Fails when Arabic characters appear outside the i18n resource files.
 // Escape hatch: `// i18n-allow-arabic` on the SAME line (Mobile convention).
 // Pure helpers are exported so this guard is unit-tested on synthetic sources.
-import { lineOf, normalizePath, readText, walkFiles } from './lib/walk.js';
+import { normalizePath, readText, walkFiles } from './lib/walk.js';
 
 const ARABIC =
   /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
