@@ -1,0 +1,19 @@
+{
+  "app": {
+    "title": "AZIB Admin",
+    "subtitle": "Development environment is ready. No administrative features in this phase."
+  },
+  "start": {
+    "heading": "Setup complete",
+    "mode": "Build mode",
+    "modeDemo": "Demo",
+    "modeBackend": "Backend",
+    "language": "Language",
+    "switchLanguage": "Switch to Arabic",
+    "nextPhase": "Next phase: shared contracts"
+  },
+  "demo": {
+    "badge": "Demo data",
+    "notice": "This build is a demo and contains no real data."
+  }
+}
