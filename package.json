@@ -1,0 +1,39 @@
+{
+  "name": "azib-admin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "dev": "vite --mode demo",
+    "build:demo": "vite build --mode demo",
+    "build:prod": "vite build --mode production",
+    "preview": "vite preview",
+    "lint": "npm run lint:js && npm run check:arabic && npm run check:dead-buttons",
+    "lint:js": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test --pass-with-no-tests",
+    "check:arabic": "node scripts/check-arabic.js",
+    "check:dead-buttons": "node scripts/check-dead-buttons.js",
+    "check:bundle": "node scripts/check-bundle.js"
+  },
+  "dependencies": {
+    "i18next": "^27.1.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-i18next": "^18.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.10.0",
+    "typescript": "~6.0.3"
+  }
+}
