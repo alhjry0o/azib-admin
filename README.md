@@ -88,7 +88,7 @@ npm run e2e            # Playwright — اختياري، خارج lint/test/CI
 
 React + TypeScript (strict) + **Vite** كـ**SPA** · **Tailwind v4** · **Vitest + Testing Library** · **Playwright** (هيكل) · i18next (`ar` + RTL) · **IBM Plex Sans Arabic ذاتي الاستضافة** · ESLint 9 + Prettier · **npm فقط**.
 
-> **الإصدارات:** المؤكد من التشغيل — **ESLint 9.39.5 · `eslint-plugin-react-hooks` ^7.1.1 · Vitest 5.1.2**. **بقية الإصدارات تُسجَّل من `package.json` النهائي** في `PROJECT_CONTEXT §2` — **لا أرقام مخترعة**.
+> **الإصدارات:** `PROJECT_CONTEXT §2` يسجّل **26 حزمة** من `package.json` النهائي — **7 dependencies + 19 devDependencies** · `engines.node: >=26.0.0` · `type: module`. **وإصدار npm غير معلن في الملف** (لا `packageManager`)، وكذلك Node الدقيق — موثّقان في §2.3. **لا أرقام مخترعة.**
 
 ---
 
@@ -101,7 +101,7 @@ React + TypeScript (strict) + **Vite** كـ**SPA** · **Tailwind v4** · **Vites
 - **لا `azib-contracts` ولا `azib-backend`:** حتى AD25 **لا صلاحيات فعلية**، ولا يُدّعى وجودها.
 - **لا Supabase ولا شبكة:** `.env.example` بثلاثة متغيرات عامة فقط، و**Service Role لا يصل المتصفح**.
 - **سبع مجموعات قرار بشري معلّقة** (اللجنة/النصاب/الأغلبية · أسباب القرار · نطاقات التقييم · التصدير · الخمول · الاحتفاظ · أدوار المؤسسة) — **لا قيمة افتراضية معتمدة**.
-- **`PROJECT_CONTEXT §2` ناقص الإصدارات** بانتظار `package.json` النهائي.
+- **لا طبقة بيانات ولا نماذج:** `@tanstack/react-query` · `react-hook-form` · `zod` · `@supabase/supabase-js` **غير مثبّتة** — مقصود في AD02، وتُثبَّت في AD04 وما بعدها.
 - **اقتراح `isolate: false` في Vitest** ملاحظة أداء **اختيارية، ليس بوابة**، ولم تُطبَّق.
 
 ---
