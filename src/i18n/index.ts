@@ -16,14 +16,15 @@ export function directionOf(language: Language): 'rtl' | 'ltr' {
   return language === 'ar' ? 'rtl' : 'ltr';
 }
 
-void i18n.use(initReactI18next).init({
+// Readiness is explicit: callers/tests await this instead of relying on the
+// removed `initImmediate` option. Resources are inline, so no backend loads.
+export const i18nReady: Promise<unknown> = i18n.use(initReactI18next).init({
   resources: {
     ar: { translation: ar },
     en: { translation: en },
   },
   lng: DEFAULT_LANGUAGE,
   fallbackLng: 'en',
-  initImmediate: false,
   interpolation: { escapeValue: false },
 });
 
